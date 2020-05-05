@@ -6,3 +6,4 @@
 | 4. | /etc/apache2/mods-available/ | directory for available modules |
 | 5. | /var/run/apache2/apache.pid | server process ID |
 | 6. | /var/www/html/ | directory for public html files |
+| 7. | /etc/apache2/sites-available/000-default.conf | Main configuration file |
